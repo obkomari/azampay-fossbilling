@@ -1,6 +1,6 @@
 # AzamPay Payment Adapter for FOSSBilling
 
-This is the FOSSBilling payment gateway adapter converted from the AzamPay WHMCS module.
+This is the FOSSBilling payment gateway adapter for AzamPay.
 
 ## Files
 
